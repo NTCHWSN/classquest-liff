@@ -24,7 +24,15 @@ LIFF_ID = '2010315108-GfQGlC5Q'
 API_URL = 'https://script.google.com/macros/s/AKfycbxnlrIlkcVfeASxYTEtKJT9nYpzdinfj1K5ZmINzu97sHQ5z_Fpz0CY4pjBHTjtoGJS-g/exec'
 ```
 
-## วิธี Deploy แบบง่ายด้วย GitHub Pages
+## สถานะ Deploy ล่าสุด
+
+Deploy แล้ว:
+
+- GitHub repo: `https://github.com/NTCHWSN/classquest-liff`
+- GitHub Pages URL: `https://ntchwsn.github.io/classquest-liff/`
+- LIFF Endpoint ของ `2010315108-GfQGlC5Q` ถูกเปลี่ยนเป็น URL นี้แล้ว
+
+## วิธี Deploy แบบง่ายด้วย GitHub Pages ถ้าต้องทำซ้ำ
 
 1. สร้าง repository ใหม่ เช่น `classquest-liff`
 2. อัปโหลดไฟล์ทั้งหมดในโฟลเดอร์นี้ขึ้น repo
